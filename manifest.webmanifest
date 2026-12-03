@@ -1,0 +1,21 @@
+{
+  "id": "/NASA-SPACEx/",
+  "name": "SPACE BOYZ – NASA SpaceX",
+  "short_name": "SPACE BOYZ",
+  "description": "Explore space, build rockets and complete astronaut missions.",
+  "start_url": "/NASA-SPACEx/",
+  "scope": "/NASA-SPACEx/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070b1b",
+  "theme_color": "#070b1b",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/NASA-SPACEx/pwa-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
